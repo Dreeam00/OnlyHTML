@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Dictionary</title>
+</head>
+<body>
+    <header>
+        <table align="center" cellpadding="10">
+            <tr>
+                <td><b><font size="5">&#9633; HTML Dictionary</font></b></td>
+                <td>
+                    <nav>
+                        <a href="#metadata">Metadata</a> |
+                        <a href="#flow">Flow</a> |
+                        <a href="#sectioning">Sectioning</a> |
+                        <a href="#heading">Heading</a> |
+                        <a href="#phrasing">Phrasing</a> |
+                        <a href="#embedded">Embedded</a> |
+                        <a href="#interactive">Interactive</a> |
+                        <a href="#bonus">Bonus</a>
+                    </nav>
+                </td>
+            </tr>
+        </table>
+    </header>
+
+    <hr>
+
+    <main>
+        <div class="hero">
+            <center>
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/960px-HTML5_logo_and_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20170517184425" alt="HTML5 Logo" width="350">
+                <br><small>Own work using: Official HTML5 logo by W3C. Licensed under the CC-by 3.0, Image by W3C</small>
+            </center>
+        </div>
+
+        <div class="welcome">
+            <center>
+                <h1>Welcome to the HTML Dictionary</h1>
+                <p>This dictionary provides a list of HTML elements, their roles, and practical notes for understanding document structure and semantics.</p>
+                <p>Use the navigation links above to jump directly to a category.</p>
+            </center>
+        </div>
+
+        <hr>
+
+        <section id="metadata">
+            <fieldset>
+                <legend><h2>Metadata</h2></legend>
+                <p>Metadata elements provide information about the document, such as its title, character encoding, and linked resources.</p>
+                <ul>
+                    <li><a href="dictionary/title.html"><b>&lt;title&gt;</b></a>: Specifies the document title shown in the browser tab or window.</li>
+                    <li><a href="dictionary/meta.html"><b>&lt;meta&gt;</b></a>: Provides metadata such as character encoding (<code>charset</code>) and viewport settings.</li>
+                    <li><a href="dictionary/link.html"><b>&lt;link&gt;</b></a>: Defines relationships between the current document and external resources.</li>
+                    <li><a href="dictionary/style.html"><b>&lt;style&gt;</b></a>: Embeds style information for a document or part of a document.</li>
+                    <li><a href="dictionary/script.html"><b>&lt;script&gt;</b></a>: Embeds or references executable code or data blocks.</li>
+                </ul>
+                <details>
+                    <summary>Usage Note</summary>
+                    <p>Most metadata elements belong inside <code>&lt;head&gt;</code> rather than <code>&lt;body&gt;</code>.</p>
+                </details>
+            </fieldset>
+        </section>
+
+        <br>
+
+        <section id="flow">
+            <fieldset>
+                <legend><h2>Flow</h2></legend>
+                <p>Flow elements are commonly used within the body of a document to group content and form paragraphs or blocks.</p>
+                <ul>
+                    <li><a href="dictionary/html.html"><b>&lt;html&gt;</b></a>: The root element of every HTML document.</li>
+                    <li><a href="dictionary/head.html"><b>&lt;head&gt;</b></a>: Container for metadata (title, charset, etc.). Not displayed directly.</li>
+                    <li><a href="dictionary/body.html"><b>&lt;body&gt;</b></a>: The content container — all visible page elements live inside it.</li>
+                    <li><a href="dictionary/div.html"><b>&lt;div&gt;</b></a>: Generic flow container with no semantic meaning of its own.</li>
+                    <li><a href="dictionary/p.html"><b>&lt;p&gt;</b></a>: Represents a paragraph.</li>
+                    <li><a href="dictionary/pre.html"><b>&lt;pre&gt;</b></a>: Represents preformatted text where whitespace and line breaks are preserved.</li>
+                    <li><a href="dictionary/blockquote.html"><b>&lt;blockquote&gt;</b></a>: Indicates a section quoted from another source.</li>
+                    <li><a href="dictionary/ol.html"><b>&lt;ol&gt;</b></a>: Ordered (numbered) list. Items go in &lt;li&gt;.</li>
+                    <li><a href="dictionary/ul.html"><b>&lt;ul&gt;</b></a>: Unordered (bulleted) list. Items go in &lt;li&gt;.</li>
+                    <li><a href="dictionary/li.html"><b>&lt;li&gt;</b></a>: A single item inside an ordered or unordered list.</li>
+                    <li><a href="dictionary/dl.html"><b>&lt;dl&gt;</b></a>: Description (glossary) list. Terms in &lt;dt&gt;, descriptions in &lt;dd&gt;.</li>
+                    <li><a href="dictionary/dt.html"><b>&lt;dt&gt;</b></a>: A term in a description list.</li>
+                    <li><a href="dictionary/dd.html"><b>&lt;dd&gt;</b></a>: The description of a term in a description list.</li>
+                    <li><a href="dictionary/figure.html"><b>&lt;figure&gt;</b></a>: Self-contained content (illustration, diagram) optionally with &lt;figcaption&gt;.</li>
+                    <li><a href="dictionary/figcaption.html"><b>&lt;figcaption&gt;</b></a>: Caption for a &lt;figure&gt;. First or last child of the figure.</li>
+                    <li><a href="dictionary/ins.html"><b>&lt;ins&gt;</b></a>: Text inserted into the document (underlined by default).</li>
+                    <li><a href="dictionary/del.html"><b>&lt;del&gt;</b></a>: Text deleted from the document (strikethrough by default).</li>
+                </ul>
+                <details>
+                    <summary>Usage Note</summary>
+                    <p>Prefer semantic elements (like <code>&lt;p&gt;</code> or <code>&lt;section&gt;</code>) when a clearer meaning fits, and use <code>&lt;div&gt;</code> when a neutral wrapper is needed.</p>
+                </details>
+            </fieldset>
+        </section>
+
+        <br>
+
+        <section id="sectioning">
+            <fieldset>
+                <legend><h2>Sectioning</h2></legend>
+                <p>Sectioning elements organize content into structural blocks and landmarks.</p>
+                <ul>
+                    <li><a href="dictionary/header.html"><b>&lt;header&gt;</b></a>: Represents introductory content or introductory navigational aids.</li>
+                    <li><a href="dictionary/nav.html"><b>&lt;nav&gt;</b></a>: Represents a section of a page whose purpose is to provide navigation links.</li>
+                    <li><a href="dictionary/main.html"><b>&lt;main&gt;</b></a>: Represents the dominant content of the <code>&lt;body&gt;</code>.</li>
+                    <li><a href="dictionary/section.html"><b>&lt;section&gt;</b></a>: Represents a thematic grouping of content, typically with a heading.</li>
+                    <li><a href="dictionary/article.html"><b>&lt;article&gt;</b></a>: Represents a self-contained composition intended to be independently distributable or reusable.</li>
+                    <li><a href="dictionary/footer.html"><b>&lt;footer&gt;</b></a>: Represents footer content for its nearest sectioning content or root element.</li>
+                </ul>
+            </fieldset>
+        </section>
+
+        <br>
+
+        <section id="heading">
+            <fieldset>
+                <legend><h2>Heading</h2></legend>
+                <p>Heading elements define section headings from top-level titles down to subheadings.</p>
+                <ul>
+                    <li><a href="dictionary/h1.html"><b>&lt;h1&gt;</b></a>: Highest-level heading.</li>
+                    <li><a href="dictionary/h2.html"><b>&lt;h2&gt;</b></a>: Second-level heading.</li>
+                    <li><a href="dictionary/h3.html"><b>&lt;h3&gt;</b></a>: Third-level heading.</li>
+                    <li><a href="dictionary/h4.html"><b>&lt;h4&gt;</b></a>: Fourth-level heading.</li>
+                    <li><a href="dictionary/h5.html"><b>&lt;h5&gt;</b></a>: Fifth-level heading.</li>
+                    <li><a href="dictionary/h6.html"><b>&lt;h6&gt;</b></a>: Sixth-level heading.</li>
+                </ul>
+                <details>
+                    <summary>Usage Note</summary>
+                    <p>Avoid skipping heading levels arbitrarily just to change font size; keep the hierarchy logical.</p>
+                </details>
+            </fieldset>
+        </section>
+
+        <br>
+
+        <section id="phrasing">
+            <fieldset>
+                <legend><h2>Phrasing</h2></legend>
+                <p>Phrasing elements define text and inline-level content within paragraphs and headings.</p>
+                <ul>
+                    <li><a href="dictionary/a.html"><b>&lt;a&gt;</b></a>: Creates a hyperlink (when given an <code>href</code> attribute).</li>
+                    <li><a href="dictionary/q.html"><b>&lt;q&gt;</b></a>: Defines a short inline quotation — browsers add quotes automatically.</li>
+                    <li><a href="dictionary/cite.html"><b>&lt;cite&gt;</b></a>: Represents the title of a creative work (rendered in italics).</li>
+                    <li><a href="dictionary/abbr.html"><b>&lt;abbr&gt;</b></a>: Defines an abbreviation; hover to see the full form.</li>
+                    <li><a href="dictionary/time.html"><b>&lt;time&gt;</b></a>: Represents a machine-readable date or time.</li>
+                    <li><a href="dictionary/data.html"><b>&lt;data&gt;</b></a>: Links displayed content to a machine-readable value.</li>
+                    <li><a href="dictionary/mark.html"><b>&lt;mark&gt;</b></a>: Highlights text (yellow by default).</li>
+                    <li><a href="dictionary/ruby.html"><b>&lt;ruby&gt;</b></a>: East Asian ruby annotation (furigana). Paired with &lt;rt&gt;.</li>
+                    <li><a href="dictionary/rt.html"><b>&lt;rt&gt;</b></a>: Ruby annotation text for a &lt;ruby&gt; element.</li>
+                    <li><a href="dictionary/rp.html"><b>&lt;rp&gt;</b></a>: Parentheses for ruby fallback in unsupported browsers.</li>
+                    <li><a href="dictionary/wbr.html"><b>&lt;wbr&gt;</b></a>: Optional line break point in long text.</li>
+                    <li><a href="dictionary/samp.html"><b>&lt;samp&gt;</b></a>: Sample output from a program (monospace).</li>
+                    <li><a href="dictionary/kbd.html"><b>&lt;kbd&gt;</b></a>: Keyboard input key (rendered as a key box).</li>
+                    <li><a href="dictionary/var.html"><b>&lt;var&gt;</b></a>: A variable in math or programming context.</li>
+                    <li><a href="dictionary/dfn.html"><b>&lt;dfn&gt;</b></a>: The defining instance of a term (first use).</li>
+                    <li><a href="dictionary/span.html"><b>&lt;span&gt;</b></a>: Generic inline phrasing container.</li>
+                    <li><a href="dictionary/b.html"><b>&lt;b&gt;</b></a>: Draws attention to text without adding importance.</li>
+                    <li><a href="dictionary/em.html"><b>&lt;em&gt;</b></a>: Marks stress emphasis on text.</li>
+                    <li><a href="dictionary/i.html"><b>&lt;i&gt;</b></a>: Alternate voice, mood, or technical term.</li>
+                    <li><a href="dictionary/strong.html"><b>&lt;strong&gt;</b></a>: Strong importance or urgency.</li>
+                    <li><a href="dictionary/code.html"><b>&lt;code&gt;</b></a>: A fragment of computer code.</li>
+                    <li><a href="dictionary/img.html"><b>&lt;img&gt;</b></a>: Embeds an image into the document.</li>
+                </ul>
+            </fieldset>
+        </section>
+
+        <br>
+
+        <section id="embedded">
+            <fieldset>
+                <legend><h2>Embedded</h2></legend>
+                <p>Embedded elements import another resource or a separate rendering context into the document.</p>
+                <ul>
+                    <li><a href="dictionary/iframe.html"><b>&lt;iframe&gt;</b></a>: Embeds a nested browsing context (another HTML page).</li>
+                    <li><a href="dictionary/picture.html"><b>&lt;picture&gt;</b></a>: Container for multiple &lt;source&gt; elements — client-side image format/size selection.</li>
+                    <li><a href="dictionary/source.html"><b>&lt;source&gt;</b></a>: Defines media sources for &lt;audio&gt;, &lt;video&gt;, or &lt;picture&gt;.</li>
+                    <li><a href="dictionary/video.html"><b>&lt;video&gt;</b></a>: Embeds media that plays video content.</li>
+                    <li><a href="dictionary/audio.html"><b>&lt;audio&gt;</b></a>: Embeds a sound or audio stream.</li>
+                    <li><a href="dictionary/canvas.html"><b>&lt;canvas&gt;</b></a>: Provides a bitmap area for drawing graphics via scripts.</li>
+                    <li><a href="dictionary/svg.html"><b>&lt;svg&gt;</b></a>: Embeds scalable vector graphics markup.</li>
+                </ul>
+            </fieldset>
+        </section>
+
+        <br>
+
+        <section id="interactive">
+            <fieldset>
+                <legend><h2>Interactive</h2></legend>
+                <p>Interactive elements are specifically intended for user interaction.</p>
+                <ul>
+                    <li><a href="dictionary/form.html"><b>&lt;form&gt;</b></a>: Creates a form for collecting user input.</li>
+                    <li><a href="dictionary/label.html"><b>&lt;label&gt;</b></a>: Defines a label for a form control (clicking focuses the input).</li>
+                    <li><a href="dictionary/fieldset.html"><b>&lt;fieldset&gt;</b></a>: Groups related form controls with a visible border.</li>
+                    <li><a href="dictionary/legend.html"><b>&lt;legend&gt;</b></a>: Caption for a &lt;fieldset&gt;. Must be the first child.</li>
+                    <li><a href="dictionary/button.html"><b>&lt;button&gt;</b></a>: Represents a clickable button.</li>
+                    <li><a href="dictionary/input.html"><b>&lt;input&gt;</b></a>: Represents a typed data field allowing the user to edit data.</li>
+                    <li><a href="dictionary/select.html"><b>&lt;select&gt;</b></a>: Represents a control providing a menu of options.</li>
+                    <li><a href="dictionary/textarea.html"><b>&lt;textarea&gt;</b></a>: Represents a multi-line plain-text editing control.</li>
+                    <li><a href="dictionary/details.html"><b>&lt;details&gt;</b></a>: Represents a disclosure widget from which the user can obtain additional information.</li>
+                    <li><a href="dictionary/summary.html"><b>&lt;summary&gt;</b></a>: Specifies a summary, caption, or legend for a <code>&lt;details&gt;</code> element's disclosure box.</li>
+                </ul>
+            </fieldset>
+        </section>
+
+        <br>
+
+        <section id="bonus">
+            <fieldset>
+                <legend><h2>Bonus: Obsolete Elements</h2></legend>
+                <p>Obsolete elements are no longer part of standard HTML5. Browsers may still render some of them for backward compatibility, but new pages should avoid them.</p>
+                <ul>
+                    <li><a href="dictionary/font.html"><b>&lt;font&gt;</b></a>: Historically used to set font face, size, and color.</li>
+                    <li><a href="dictionary/center.html"><b>&lt;center&gt;</b></a>: Historically used to center-align content.</li>
+                    <li><a href="dictionary/marquee.html"><b>&lt;marquee&gt;</b></a>: Non-standard scrolling text element from older browsers.</li>
+                    <li><a href="dictionary/strike.html"><b>&lt;strike&gt;</b></a>: Obsolete strikethrough element (use <code>&lt;s&gt;</code> or <code>&lt;del&gt;</code> instead).</li>
+                    <li><a href="dictionary/big.html"><b>&lt;big&gt;</b></a>: Obsolete element that increased text size by one step.</li>
+                </ul>
+            </fieldset>
+        </section>
+    </main>
+
+    <br>
+
+    <footer>
+        <hr>
+        <table width="100%" cellpadding="10">
+            <tr>
+                <td align="left"><small>Pure HTML5 Only — Dictionary</small></td>
+                <td align="center">
+                    <a href="index.html">Home</a> |
+                    <a href="minigame.html">Minigame</a>
+                </td>
+                <td align="right"><small>&copy; 2026 HTML Dictionary</small></td>
+            </tr>
+        </table>
+    </footer>
+</body>
+</html>

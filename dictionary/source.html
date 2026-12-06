@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>&lt;source&gt; - HTML Dictionary</title>
+</head>
+<body>
+    <h1>HTML &lt;source&gt; Tag</h1>
+    <p>The <b>&lt;source&gt;</b> element defines multiple media resources for &lt;audio&gt;, &lt;video&gt;, or &lt;picture&gt;. It has no visual output itself — the browser picks the best match.</p>
+    <h2>Example</h2>
+    <pre><code>&lt;source src="movie.mp4" type="video/mp4"&gt;
+&lt;source src="movie.webm" type="video/webm"&gt;</code></pre>
+    <h2>Visual Example</h2>
+    <fieldset><legend>A &lt;source&gt; inside a picture element (pure HTML)</legend>
+        <figure>
+            <picture>
+                <source media="(min-width: 800px)" srcset="https://upload.wikimedia.org/wikipedia/commons/a/a6/Malkimalalka.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Reaktormodell_-_panoramio.jpg/250px-Reaktormodell_-_panoramio.jpg?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail" alt="Fallback image" width="150">
+            </picture>
+        </figure>
+    </fieldset>
+    <a href="../dict.html">Back to Dictionary</a>
+</body>
+</html>

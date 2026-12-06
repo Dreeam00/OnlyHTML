@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>&lt;dialog&gt; - HTML Dictionary</title>
+</head>
+<body>
+    <h1>HTML &lt;dialog&gt; Tag</h1>
+    <p>The <b>&lt;dialog&gt;</b> element represents a dialog box or other interactive component such as a checker, subwindow, or inspector. It is one of the few HTML elements that can create a modal overlay without any JavaScript or CSS.</p>
+    <h2>Example</h2>
+    <pre><code>&lt;dialog open&gt;
+  &lt;p&gt;This dialog is visible by default!&lt;/p&gt;
+  &lt;form method="dialog"&gt;
+    &lt;button&gt;Close&lt;/button&gt;
+  &lt;/form&gt;
+&lt;/dialog&gt;</code></pre>
+    <h2>Visual Example</h2>
+    <fieldset><legend>Pure HTML modal dialog (no JS!)</legend>
+        <dialog open>
+            <p><b>This is a pure HTML dialog!</b></p>
+            <form method="dialog">
+                <button type="submit">Close Dialog</button>
+            </form>
+        </dialog>
+    </fieldset>
+    <h2>Key Attributes</h2>
+    <dl>
+        <dt><b>open</b></dt><dd>Makes the dialog visible on page load.</dd>
+        <dt><b>method="dialog"</b></dt><dd>When placed on a &lt;button&gt; or &lt;form&gt;, clicking it closes the dialog.</dd>
+    </dl>
+    <a href="../dict.html">Back to Dictionary</a>
+</body>
+</html>

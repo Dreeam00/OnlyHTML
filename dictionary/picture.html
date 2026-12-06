@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>&lt;picture&gt; - HTML Dictionary</title>
+</head>
+<body>
+    <h1>HTML &lt;picture&gt; Tag</h1>
+    <p>The <b>&lt;picture&gt;</b> element provides multiple sources for an image, allowing the browser to choose the best format based on viewport size or support. Used with &lt;source&gt; and &lt;img&gt;.</p>
+    <h2>Example</h2>
+    <pre><code>&lt;picture&gt;
+  &lt;source media="(min-width: 800px)" srcset="wide.jpg"&gt;
+  &lt;img src="narrow.jpg" alt="Responsive image"&gt;
+&lt;/picture&gt;</code></pre>
+    <h2>Visual Example</h2>
+    <fieldset><legend>&lt;picture&gt; wraps multiple sources and a fallback &lt;img&gt;</legend>
+        <p>This picture element contains one source that references the HTML5 logo:</p>
+        <figure>
+            <picture>
+                <source media="(min-width: 600px)" srcset="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/960px-HTML5_logo_and_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20170517184425">
+                <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/HTML5_logo_and_wordmark.svg/960px-HTML5_logo_and_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20170517184425" alt="HTML5 Logo" width="150">
+            </picture>
+        </figure>
+    </fieldset>
+    <a href="../dict.html">Back to Dictionary</a>
+</body>
+</html>
